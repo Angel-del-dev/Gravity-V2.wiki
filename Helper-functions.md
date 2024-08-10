@@ -32,7 +32,7 @@ return View::Render('test', [ 'user_list' => $result ], ['user_list']);
 /*
  `/helpers/user_list.php`
 */
-function ResultToList($user_list) {
+function ResultToList($user_list):string {
   ...
 }
 ```
