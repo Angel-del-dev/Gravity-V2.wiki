@@ -5,7 +5,7 @@
 
 # Required data
 The enviroment variables for the `mysql_database` must be set  
-just like the [example](https://github.com/Angel-del-dev/Gravity-V2/wiki/Enviroment-variables)
+just like the [example](https://github.com/Angel-del-dev/Gravity-V2/wiki/Enviroment-variables#contents)
 
 ## Mysql PDO example
 ```php
