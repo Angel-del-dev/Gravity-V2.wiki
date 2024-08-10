@@ -1,6 +1,7 @@
 # Types of database connections
 
-As of Aug 10 2024, Gravity2 only allows for Mysql pdo connection
+* PDO
+ + Mysql
 
 # Required data
 The enviroment variables for the `mysql_database` must be set  
