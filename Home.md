@@ -7,5 +7,5 @@
 * [Enviroment variables](https://github.com/Angel-del-dev/Gravity-V2/wiki/Enviroment-variables)
 * [Requests](https://github.com/Angel-del-dev/Gravity-V2/wiki/Requests)
 * [Helper functions](https://github.com/Angel-del-dev/Gravity-V2/wiki/Helper-functions)
-* [API Response types](https://github.com/Angel-del-dev/Gravity-V2/wiki/API-Response-types)
+* [Responses](https://github.com/Angel-del-dev/Gravity-V2/wiki/Responses)
 * [Views](https://github.com/Angel-del-dev/Gravity-V2/wiki/Views)
