@@ -28,7 +28,7 @@ The declaration of a dynamic route is identical to a static route, it's the rout
 ### Untyped parameters
 ```php
 /*
- Everything inside of '{' and '}' will be treated aas a dynamic parameter and 
+ Everything inside of '{' and '}' will be treated as a dynamic parameter and 
  will be obtained as a string
 */
 '/user/{id}'
