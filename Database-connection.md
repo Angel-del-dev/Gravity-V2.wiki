@@ -1,7 +1,7 @@
 # Types of database connections
 
 * PDO
- + Mysql
+   + Mysql
 
 # Required data
 The enviroment variables for the `mysql_database` must be set  
