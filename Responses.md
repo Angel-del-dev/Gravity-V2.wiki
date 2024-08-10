@@ -22,3 +22,16 @@ Returning a [view](https://github.com/Angel-del-dev/Gravity-V2/wiki/Views) will 
 */
 View::Render(string $path, array $variables);
 ```
+
+### Response template
+
+```php
+use lib\components\Response;
+/*
+ stdClass[
+  'ok' = true,
+  'message' = ''
+]
+*/
+return Response::Format();
+```
