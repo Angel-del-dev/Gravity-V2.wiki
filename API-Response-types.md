@@ -14,7 +14,7 @@ return Response::Handle(array|stdClass|string|int|bool $result, string $type);
 ```
 
 ### Views
-Returning a view will show the `HTML` in a browser
+Returning a [view](https://github.com/Angel-del-dev/Gravity-V2/wiki/Views) will show the `HTML` in a browser
 
 ```php
 /**
