@@ -1,5 +1,10 @@
 # Gravity2(0.0.1.alpha1)
 
+## Notes
+
+If any wiki entry contains a Gravity2 version and is inferior to the current one, it means the entry hasn't been changed since
+that version.
+
 ## Content list
 
 * [Routing](https://github.com/Angel-del-dev/Gravity-V2/wiki/Routing)
