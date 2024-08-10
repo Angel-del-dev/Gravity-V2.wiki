@@ -4,7 +4,7 @@ As of Aug 10 2024, Gravity2 only allows for Mysql pdo connection
 
 # Required data
 The enviroment variables for the `mysql_database` must be set  
-just like the [example]([enviroment variables](https://github.com/Angel-del-dev/Gravity-V2/wiki/Enviroment-variables))
+just like the [example](https://github.com/Angel-del-dev/Gravity-V2/wiki/Enviroment-variables)
 
 ## Mysql PDO example
 ```php
