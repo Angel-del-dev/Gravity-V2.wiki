@@ -20,7 +20,7 @@ Returning a [view](https://github.com/Angel-del-dev/Gravity-V2/wiki/Views) will 
 /**
 * @param string $view_route already points to '/views/' and must not contain a file extension
 */
-View::Render(string $path, array $variables);
+return View::Render(string $path, array $variables);
 ```
 
 ### Response template
