@@ -16,3 +16,4 @@ that version.
 * [Helper functions](https://github.com/Angel-del-dev/Gravity-V2/wiki/Helper-functions)
 * [Responses](https://github.com/Angel-del-dev/Gravity-V2/wiki/Responses)
 * [Views](https://github.com/Angel-del-dev/Gravity-V2/wiki/Views)
+* [Middleware](https://github.com/Angel-del-dev/Gravity-V2/wiki/Middleware)
