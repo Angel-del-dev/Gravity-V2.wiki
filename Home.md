@@ -1,4 +1,4 @@
-# Gravity2(0.0.1.alpha1)
+# Gravity2(0.0.1.beta.1)
 
 [Gravity PHP Versions](https://github.com/Angel-del-dev/Gravity-V2/wiki/Gravity-PHP-Framework-Versions)
 
